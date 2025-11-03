@@ -1,0 +1,14 @@
+artifact_uri: file:///home/alina/Desktop/%40ALINA/LINKEDIN_COURSES/MLOps_Tools_MLFlow_and_HuggingFace/mlflow-example-forked/mlruns/0/fe6807c8b1f449b08d708e65089b9ccb/artifacts
+end_time: 1762161930093
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: fe6807c8b1f449b08d708e65089b9ccb
+run_name: carefree-frog-617
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762161928575
+status: 4
+tags: []
+user_id: alina
